@@ -35,9 +35,9 @@ export default function App() {
                             width: 260,
                         },
                     }}>
-                    <Drawer.Screen name="Home" component={HomeScreen}></Drawer.Screen>
-                    <Drawer.screen name="Perfil" component={PerfilScreen}></Drawer.screen>
-                    <Drawer.screen name="Configurações" component={ConfigScreen}></Drawer.screen>
+                    <Drawer.Screen name="Home" component={HomeScreen} />
+                    <Drawer.Screen name="Perfil" component={PerfilScreen} />
+                    <Drawer.Screen name="Configurações" component={ConfigScreen} />
                 </Drawer.Navigator>
             </NavigationContainer>
         </GestureHandlerRootView>
